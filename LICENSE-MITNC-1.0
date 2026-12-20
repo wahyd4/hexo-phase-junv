@@ -1,5 +1,12 @@
-MIT + NO CLAUDE License (MITNC-1.0)
+MIT + NO CLAUDE License (MITNC-1.0) — scoped to Junwei Zhao's modifications/contributions only
 SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+SCOPE. This license applies only to the modifications, additions, and
+original content made by Junwei Zhao in this repository (the "Work"). The
+original Phase theme is Copyright (c) 2012 Tommy Chen and remains available
+under the MIT License in LICENSE; that upstream code is not covered by this
+license and is not relicensed here. Contributions from other authors, if
+any, are not covered by this license and remain under their own terms.
 
 Copyright (c) 2026 Junwei Zhao
 
